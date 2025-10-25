@@ -34,7 +34,7 @@ body {
     align-items: center;
     justify-content: center;
     min-height: calc(100% - 50%);
-    min-width: calc(100% - 30%);
+    min-width: calc(100% - 50%);
     padding: 20px 5px;
     border-radius: 10px;
     background-color: rgba(0, 0, 0, 0.5);
@@ -110,3 +110,34 @@ hr {
     }
 }
 
+.row {
+    display:flex;
+    flex-direction: row;
+    gap: 1rem;
+    margin: 2rem;
+}
+
+.cell {
+    padding: 5px;
+    border: 1px solid var(--light-color);
+    border-radius: 10px;
+    color: var(--dark-color);
+}
+
+.attribution{
+    position: absolute;
+    bottom: 10px;
+    font-size: 12px;
+    color: var(--light-color);
+}
+
+.attribution a{
+    color: var(--dark-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.attribution a:hover{
+    text-decoration: underline;
+    transition: 0.3s;
+}
